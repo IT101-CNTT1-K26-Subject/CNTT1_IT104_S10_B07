@@ -1,0 +1,203 @@
+/* Ô Mưa Phùn - kiểu của trang chủ */
+
+/* Bộ nhận diện */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Mulish, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1c2a36;
+  background-color: #f4f7fa;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Quicksand, Arial, sans-serif;
+  color: #1f5f8b;
+}
+
+/* Phần đầu trang: logo trái, menu giữa, tìm kiếm và giỏ hàng phải */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #d3dde6;
+  background-color: #ffffff;
+}
+
+.logo {
+  font-family: Quicksand, Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #1f5f8b;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.main-nav a {
+  font-weight: 700;
+  text-decoration: none;
+  color: #1f5f8b;
+}
+
+.shop-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cart-link {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #1c2a36;
+  background-color: #ffd23f;
+}
+
+/* Thẻ sản phẩm */
+main {
+  padding: 32px 24px;
+}
+
+.product-card {
+  flex: 1 1 240px;
+  padding: 16px;
+  border: 1px solid #d3dde6;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+}
+
+.product-name {
+  margin: 12px 0 4px;
+  font-size: 1.125rem;
+}
+
+.product-desc {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: #566573;
+}
+
+.product-price {
+  margin: 8px 0 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #b23a12;
+}
+
+/* Lưới thẻ sản phẩm: tự xuống dòng, co giãn */
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+/* Chân trang bốn cột */
+.site-footer {
+  padding: 40px 24px 24px;
+  color: #dbe7f0;
+  background-color: #16354f;
+}
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer-col {
+  flex: 1 1 150px;
+}
+
+.footer-col h2 {
+  margin: 0 0 8px;
+  font-size: 1.125rem;
+  color: #ffffff;
+}
+
+.footer-col ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-col a {
+  color: #ffd23f;
+}
+
+.copyright {
+  margin: 24px 0 0;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.product-meta{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 8px 0 0;
+}
+
+.product-meta .product-price{
+  margin: 0;
+}
+
+.stock{
+  margin: 0;
+  padding: 2px 8px;
+  border-radius: 8px;
+  color: #1d5b3a;
+  background-color: #e3f2e9;
+  font-weight: 700;
+  font-size: 0.8125rem;
+}
+
+.footer-bottom{
+  display: flex;
+  flex-wrap: wrap;
+  margin: 24px 0 0;
+  padding: 16px 0 0;
+  border-top: 1px solid #2f5677;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-bottom .copyright{
+  margin: 0;
+}
+
+.back-to-top{
+  color: #ffd23f;
+  font-weight: 700;
+}
